@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Üye Ol</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --border-color: #30363d;
+            --text-primary: #f0f6fc;
+            --text-secondary: #8b949e;
+            --accent-color: #238636;
+            --accent-hover: #2ea043;
+            --focus-ring: #1f6feb;
+            --error-color: #f85149;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 1rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .header h1 {
+            font-size: 1.75rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .header p {
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+            position: relative;
+        }
+
+        label {
+            display: block;
+            font-size: 0.875rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        input {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            background-color: var(--bg-color);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: var(--focus-ring);
+            box-shadow: 0 0 0 3px rgba(31, 111, 235, 0.3);
+        }
+
+        .toggle-password {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: var(--text-secondary);
+            cursor: pointer;
+            font-size: 0.85rem;
+            padding: 4px;
+        }
+
+        .toggle-password:hover {
+            color: var(--text-primary);
+        }
+
+        .error-message {
+            color: var(--error-color);
+            font-size: 0.75rem;
+            margin-top: 0.375rem;
+            display: none;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 0.75rem;
+            background-color: var(--accent-color);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: 0 0 0 rgba(46, 160, 67, 0);
+            margin-top: 0.5rem;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-hover);
+            box-shadow: 0 0 15px rgba(46, 160, 67, 0.4);
+        }
+
+        .links {
+            text-align: center;
+            margin-top: 1.5rem;
+            font-size: 0.875rem;
+        }
+
+        a {
+            color: var(--focus-ring);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Hesap Oluştur</h1>
+            <p>Hemen ücretsiz üye olun</p>
+        </div>
+        <form id="signupForm" novalidate>
+            <div class="form-group">
+                <label for="fullname">Ad Soyad</label>
+                <input type="text" id="fullname" placeholder="Ad Soyad">
+                <div class="error-message" id="nameError">Ad Soyad boş olamaz.</div>
+            </div>
+            <div class="form-group">
+                <label for="email">E-posta Adresi</label>
+                <input type="email" id="email" placeholder="ornek@mail.com">
+                <div class="error-message" id="emailError">Geçerli bir e-posta adresi girin.</div>
+            </div>
+            <div class="form-group">
+                <label for="password">Şifre</label>
+                <div class="input-wrapper">
+                    <input type="password" id="password" placeholder="••••••••">
+                    <button type="button" class="toggle-password" onclick="togglePassword('password', this)">Göster</button>
+                </div>
+                <div class="error-message" id="passwordError">Şifre en az 6 karakter olmalıdır.</div>
+            </div>
+            <div class="form-group">
+                <label for="confirmPassword">Şifre Tekrar</label>
+                <div class="input-wrapper">
+                    <input type="password" id="confirmPassword" placeholder="••••••••">
+                    <button type="button" class="toggle-password" onclick="togglePassword('confirmPassword', this)">Göster</button>
+                </div>
+                <div class="error-message" id="confirmError">Şifreler eşleşmiyor.</div>
+            </div>
+            <button type="submit" class="btn">Üye Ol</button>
+            <div class="links">
+                <a href="index.html">Zaten hesabın var mı? Giriş yap</a>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        function togglePassword(fieldId, btn) {
+            const field = document.getElementById(fieldId);
+            if (field.type === 'password') {
+                field.type = 'text';
+                btn.textContent = 'Gizle';
+            } else {
+                field.type = 'password';
+                btn.textContent = 'Göster';
+            }
+        }
+
+        document.getElementById('signupForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const fullname = document.getElementById('fullname');
+            const email = document.getElementById('email');
+            const password = document.getElementById('password');
+            const confirmPassword = document.getElementById('confirmPassword');
+            
+            const nameError = document.getElementById('nameError');
+            const emailError = document.getElementById('emailError');
+            const passwordError = document.getElementById('passwordError');
+            const confirmError = document.getElementById('confirmError');
+            
+            let isValid = true;
+            
+            // Ad Soyad kontrolü
+            if (!fullname.value.trim()) {
+                nameError.style.display = 'block';
+                fullname.style.borderColor = 'var(--error-color)';
+                isValid = false;
+            } else {
+                nameError.style.display = 'none';
+                fullname.style.borderColor = 'var(--border-color)';
+            }
+            
+            // E-posta kontrolü
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!email.value.trim() || !emailRegex.test(email.value)) {
+                emailError.style.display = 'block';
+                email.style.borderColor = 'var(--error-color)';
+                isValid = false;
+            } else {
+                emailError.style.display = 'none';
+                email.style.borderColor = 'var(--border-color)';
+            }
+            
+            // Şifre kontrolü
+            if (!password.value.trim() || password.value.length < 6) {
+                passwordError.style.display = 'block';
+                password.style.borderColor = 'var(--error-color)';
+                isValid = false;
+            } else {
+                passwordError.style.display = 'none';
+                password.style.borderColor = 'var(--border-color)';
+            }
+            
+            // Şifre Tekrar kontrolü
+            if (confirmPassword.value !== password.value || !confirmPassword.value.trim()) {
+                confirmError.style.display = 'block';
+                confirmPassword.style.borderColor = 'var(--error-color)';
+                isValid = false;
+            } else {
+                confirmError.style.display = 'none';
+                confirmPassword.style.borderColor = 'var(--border-color)';
+            }
+            
+            if (isValid) {
+                alert('Kayıt işlemi başarılı! (Demo)');
+            }
+        });
+    </script>
+</body>
+</html>
