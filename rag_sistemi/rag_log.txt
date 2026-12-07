@@ -1,0 +1,40 @@
+Tarih/Saat: 2026-12-07 14:03:22
+Soru: Pazar günleri kütüphane açık mı?
+Kaynaklar: Parça 3 (puan: 6.0), Parça 2 (puan: 4.0), Parça 1 (puan: 2.0)
+Cevap: Pazar günleri kütüphane kapalıdır.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:03:58
+Soru: Bir üye aynı anda kaç kitap ödünç alabilir?
+Kaynaklar: Parça 4 (puan: 14.0), Parça 10 (puan: 3.0), Parça 5 (puan: 2.0)
+Cevap: Bir üye aynı anda en fazla 3 kitap ödünç alabilir.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:04:10
+Soru: Standart ödünç alma süresi kaç gündür?
+Kaynaklar: Parça 5 (puan: 10.0), Parça 4 (puan: 2.0), Parça 6 (puan: 2.0)
+Cevap: Standart ödünç alma süresi 14 gündür.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:04:16
+Soru: İade süresi ne kadar uzatılabilir?
+Kaynaklar: Parça 6 (puan: 6.0), Parça 5 (puan: 2.0)
+Cevap: İade süresi en fazla 1 kez ve 7 gün süreyle uzatılabilir.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:04:23
+Soru: Gecikme ücreti ne kadardır?
+Kaynaklar: Parça 7 (puan: 4.0)
+Cevap: Gecikilen her gün için kitap başına 5 TL'dir.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:04:32
+Soru: Üyelik kartı ücreti ne kadardır?
+Kaynaklar: Parça 7 (puan: 2.0)
+Cevap: Bu bilgi kurum belgesinde bulunmamaktadır.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:04:48
+Soru: E-kitap erişimi nasıl sağlanır?
+Kaynaklar: Parça 4 (puan: 2.0), Parça 7 (puan: 2.0), Parça 10 (puan: 1.0)
+Cevap: Bu bilgi kurum belgesinde bulunmamaktadır.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:05:01
+Soru: Kütüphane kaç yılında kurulmuştur?
+Kaynaklar: Parça 1 (puan: 2.0), Parça 2 (puan: 2.0), Parça 3 (puan: 2.0)
+Cevap: Bu bilgi kurum belgesinde bulunmamaktadır.
+--------------------------------------------------

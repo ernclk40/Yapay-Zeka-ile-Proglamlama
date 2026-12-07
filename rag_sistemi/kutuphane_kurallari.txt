@@ -1,0 +1,10 @@
+Kütüphane hafta içi 08:30 ile 20:00 saatleri arasında açıktır.
+Cumartesi günleri kütüphane 10:00 ile 17:00 saatleri arasında hizmet verir.
+Pazar günleri kütüphane kapalıdır.
+Bir üye aynı anda en fazla 3 kitap ödünç alabilir.
+Standart ödünç alma süresi 14 gündür.
+İade süresi en fazla 1 kez ve 7 gün süreyle uzatılabilir.
+Gecikilen her gün için kitap başına 5 TL gecikme ücreti uygulanır.
+Kütüphane içinde yüksek sesle konuşmak ve telefonla görüşmek yasaktır.
+Okuma salonunda yiyecek ve kapaksız içecek bulundurulamaz.
+Kayıp kitapların bedeli güncel piyasa fiyatına göre üye tarafından karşılanır.
